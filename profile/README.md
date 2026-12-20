@@ -22,7 +22,7 @@ mzcydev (he/him)
 <!-- UPTIME-START -->
 ```bash
 root@mzcydev:~# uptime
- 22:46:27 up 3639 days,  1221 commits,  load average: 0.42, 0.33, 0.12
+ 01:40:12 up 3640 days,  1223 commits,  load average: 0.42, 0.33, 0.12
 ```
 <!-- UPTIME-END -->
 
@@ -54,23 +54,23 @@ root@mzcydev:~# cat projects.txt
 root@mzcydev:~# ./github-stats.sh
 User: mzcydev (mzcydev)
 Followers: 13
-Public Repos: 79
-Stars (total): 8   Forks (total): 4
-Commits since 2017-01-01: 1221
+Public Repos: 80
+Stars (total): 9   Forks (total): 4
+Commits since 2017-01-01: 1223
 
 Top repos by stars:
 ⭐ SpigotFix (3)
+⭐ vespera (1)
 ⭐ pterodactyl-auto-server-registry (1)
 ⭐ paper-core (1)
 ⭐ LanguageSystem (1)
-⭐ Language (1)
 
 Top languages (by primary tag):
 • Java (43)
 • Python (3)
 • Shell (1)
+• Kotlin (1)
 • HTML (1)
-• CSS (1)
 
 Done.
 ```
@@ -80,11 +80,11 @@ Done.
 ```bash
 root@mzcydev:~# ls -lah ~/repos/
 
-drwxr-xr-x  2 mzcydev dev 4.0K Dec 19  .github
-drwxr-xr-x  2 mzcydev dev 4.0K Dec 19  ezconfig
-drwxr-xr-x  2 mzcydev dev 4.0K Dec 19  pterobeacon
-drwxr-xr-x  2 mzcydev dev 4.0K Dec 19  pterodactyl-auto-server-registry
-drwxr-xr-x  2 mzcydev dev 4.0K Dec 19  TerraAllay
+drwxr-xr-x  2 mzcydev dev 4.0K Dec 20  vespera
+drwxr-xr-x  2 mzcydev dev 4.0K Dec 20  .github
+drwxr-xr-x  2 mzcydev dev 4.0K Dec 20  ezconfig
+drwxr-xr-x  2 mzcydev dev 4.0K Dec 20  pterobeacon
+drwxr-xr-x  2 mzcydev dev 4.0K Dec 20  pterodactyl-auto-server-registry
 ```
 <!-- REPOS-END -->
 

@@ -22,7 +22,7 @@ mzcydev (he/him)
 <!-- UPTIME-START -->
 ```bash
 root@mzcydev:~# uptime
- 09:50:48 up 3642 days,  1223 commits,  load average: 0.42, 0.33, 0.12
+ 17:23:30 up 3642 days,  1223 commits,  load average: 0.42, 0.33, 0.12
 ```
 <!-- UPTIME-END -->
 

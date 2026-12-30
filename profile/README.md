@@ -22,7 +22,7 @@ mzcydev (he/him)
 <!-- UPTIME-START -->
 ```bash
 root@mzcydev:~# uptime
- 18:29:51 up 3649 days,  1223 commits,  load average: 0.42, 0.33, 0.12
+ 00:05:03 up 3650 days,  1223 commits,  load average: 0.42, 0.33, 0.12
 ```
 <!-- UPTIME-END -->
 
@@ -80,11 +80,11 @@ Done.
 ```bash
 root@mzcydev:~# ls -lah ~/repos/
 
-drwxr-xr-x  2 mzcydev dev 4.0K Dec 29  .github
-drwxr-xr-x  2 mzcydev dev 4.0K Dec 29  vespera
-drwxr-xr-x  2 mzcydev dev 4.0K Dec 29  ezconfig
-drwxr-xr-x  2 mzcydev dev 4.0K Dec 29  pterobeacon
-drwxr-xr-x  2 mzcydev dev 4.0K Dec 29  pterodactyl-auto-server-registry
+drwxr-xr-x  2 mzcydev dev 4.0K Dec 30  .github
+drwxr-xr-x  2 mzcydev dev 4.0K Dec 30  vespera
+drwxr-xr-x  2 mzcydev dev 4.0K Dec 30  ezconfig
+drwxr-xr-x  2 mzcydev dev 4.0K Dec 30  pterobeacon
+drwxr-xr-x  2 mzcydev dev 4.0K Dec 30  pterodactyl-auto-server-registry
 ```
 <!-- REPOS-END -->
 
